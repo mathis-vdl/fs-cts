@@ -1,0 +1,12 @@
+mathi@PCMathis:~/fs-containers/fs-cts$ docker run -it ubuntu bash
+Unable to find image 'ubuntu:latest' locally
+latest: Pulling from library/ubuntu
+061e132f6062: Pull complete
+07873f573b71: Pull complete
+9598104fee80: Download complete
+Digest: sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
+Status: Downloaded newer image for ubuntu:latest
+root@a9b36e2ccd46:/# mkdir /usr/src/app
+root@a9b36e2ccd46:/# touch /usr/src/app/index.js
+root@a9b36e2ccd46:/# exit
+exit
